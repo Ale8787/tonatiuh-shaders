@@ -1,0 +1,63 @@
+TONATIUH SHADERS - LICENCIA DE USO CON CRÉDITOS
+Copyright (c) 2026 Alex (Ale8787)
+Página oficial: https://github.com/Ale8787/tonatiuh-shaders
+(English version below)
+
+PUEDES, GRATIS Y SIN PEDIR PERMISO
+- Usarlo y cambiar sus opciones.
+- Mostrarlo en videos, directos y capturas, también si ganas dinero con ellos.
+- Modificarlo para ti, sin ninguna condición.
+- Publicar tu versión modificada, o usar partes de su código en otro shader,
+  si cumples las condiciones de abajo.
+
+SI PUBLICAS UNA VERSIÓN MODIFICADA O USAS PARTES DEL CÓDIGO
+1. Pon este crédito en la página de descarga, en un lugar visible:
+     "Basado en Tonatiuh Shaders, creado por Alex (Ale8787)
+      https://github.com/Ale8787/tonatiuh-shaders"
+2. Conserva este archivo dentro de tu shader.
+3. Di qué cambiaste.
+4. Usa otro nombre, para que nadie la confunda con la oficial.
+   Puedes decir "basado en Tonatiuh", pero no llamarla solo "Tonatiuh Shaders".
+5. Ofrécela gratis y con estas mismas condiciones.
+
+NO PUEDES
+- Decir que lo creaste tú, ni quitar los créditos.
+- Venderlo, ni cobrar por descargarlo o por acceso anticipado, con o sin cambios.
+- Volver a subir la versión original sin cambios. Comparte el enlace oficial.
+
+Para cualquier otra cosa, pide permiso en la página oficial.
+Quien no cumpla estas condiciones pierde el permiso de distribuirlo.
+Se entrega tal como está, sin garantía de ningún tipo; el autor no responde
+por daños causados por su uso.
+
+----------------------------------------------------------------------
+
+TONATIUH SHADERS - ATTRIBUTION LICENSE (English translation)
+If the two versions differ, the Spanish one prevails.
+
+YOU MAY, FREE OF CHARGE AND WITHOUT ASKING
+- Use it and change its settings.
+- Show it in videos, streams and screenshots, including monetized ones.
+- Modify it for yourself, with no conditions.
+- Publish your modified version, or use parts of its code in another shader,
+  if you meet the conditions below.
+
+IF YOU PUBLISH A MODIFIED VERSION OR USE PARTS OF THE CODE
+1. Show this credit in a visible place on the download page:
+     "Based on Tonatiuh Shaders, created by Alex (Ale8787)
+      https://github.com/Ale8787/tonatiuh-shaders"
+2. Keep this file inside your shader.
+3. State what you changed.
+4. Use a different name, so nobody confuses it with the official one.
+   You may say "based on Tonatiuh", but not call it just "Tonatiuh Shaders".
+5. Offer it for free and under these same conditions.
+
+YOU MAY NOT
+- Claim you created it, or remove the credits.
+- Sell it, or charge for downloads or early access, modified or not.
+- Re-upload the unmodified original. Share the official link instead.
+
+For anything else, ask for permission on the official page.
+Anyone who breaks these conditions loses permission to distribute it.
+Provided as is, without warranty of any kind; the author is not liable for
+damages caused by its use.
