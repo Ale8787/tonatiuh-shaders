@@ -4,6 +4,8 @@
 
 ![Un agujero negro sobre el End](fotos/end.jpg)
 
+> **⚠ Fase beta.** Ya se puede jugar, pero todavía falta parte de la optimización y algunos arreglos. Puedes encontrar errores o FPS bajos; irá mejorando con cada versión.
+
 ### [⬇ Descargar la última versión](https://github.com/Ale8787/tonatiuh-shaders/releases/latest)
 
 ## Videos
@@ -77,6 +79,6 @@ Además, usa otro nombre, di qué cambiaste, conserva la licencia y ofrécela gr
 
 ---
 
-**English:** Tonatiuh is a shader pack for Minecraft Java 26.3 (Fabric + Sodium + Iris 1.11.7) with seasons, 3D grass and snow, auroras and a black hole in the End. Download the zip from [Releases](https://github.com/Ale8787/tonatiuh-shaders/releases/latest), drop it unopened into your `shaderpacks` folder and select it in Iris. Menus are available in English. macOS is not supported. You may publish modified versions if you credit Tonatiuh Shaders by Alex (Ale8787), use a different name and keep them free; see [LICENCIA.txt](LICENCIA.txt).
+**English:** **Beta:** playable, but some optimization and fixes are still pending. Tonatiuh is a shader pack for Minecraft Java 26.3 (Fabric + Sodium + Iris 1.11.7) with seasons, 3D grass and snow, auroras and a black hole in the End. Download the zip from [Releases](https://github.com/Ale8787/tonatiuh-shaders/releases/latest), drop it unopened into your `shaderpacks` folder and select it in Iris. Menus are available in English. macOS is not supported. You may publish modified versions if you credit Tonatiuh Shaders by Alex (Ale8787), use a different name and keep them free; see [LICENCIA.txt](LICENCIA.txt).
 
 *Proyecto no oficial. No está afiliado con Mojang ni Microsoft.*
