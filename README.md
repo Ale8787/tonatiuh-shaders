@@ -24,7 +24,7 @@ Toca una imagen para ver el video completo con sonido.
 | ![Aldea de día con pasto 3D](fotos/aldea_dia.jpg) | ![Cueva con menas que brillan](fotos/cueva.jpg) |
 | ![El Nether](fotos/nether.jpg) | ![El End](fotos/end.jpg) |
 
-*Tomadas dentro del juego con ajustes personalizados, así que algunos colores cambian respecto a los de fábrica.*
+*Tomadas dentro del juego.*
 
 ## Qué incluye
 
@@ -44,14 +44,23 @@ Toca una imagen para ver el video completo con sonido.
 - **Minecraft Java 26.3** con **Fabric, Sodium e Iris 1.11.7**. Es la combinación probada; otras versiones y OptiFine no se han probado.
 - **Tarjeta gráfica con OpenGL 4.3 y teselado.** No funciona en Mac.
 
-| Calidad | FPS medidos* | Tarjeta sugerida para unos 60 FPS** | RAM |
+| Perfil | FPS medidos* | Tarjeta sugerida para unos 60 FPS** | RAM |
 |---|---|---|---|
-| Bajo | 52 | GTX 1660 o RTX 3050 | 8 GB, mejor 16 |
-| Medio | 44 | RTX 3050 de escritorio o RTX 2060 | 16 GB |
-| Alto | 36 | RTX 3060 o RX 6600 XT | 16 GB |
+| Bajo | 76 a 174 | GTX 1650 | 8 GB, mejor 16 |
+| Medio | 58 a 118 | RTX 3050 | 16 GB |
+| Alto | 45 a 101 | RTX 3060 o RX 6600 XT | 16 GB |
 
-\* En una laptop con RTX 3050 de 6 GB y Ryzen 5 6600H, a 1920x1080, campo nevado de día y distancia de 16 chunks.
+\* En una laptop con RTX 3050 de 6 GB y Ryzen 5 6600H, a 1920x1080 y distancia de 16 chunks. El primer número es el lugar más pesado que se midió y el segundo, el Nether.
 \*\* Estimación: solo se ha probado en esa laptop. No se recomienda sin tarjeta dedicada.
+
+## Perfiles
+
+- **Alto** (predeterminado): todos los efectos.
+- **Medio:** se ve casi igual, con pasto y nieve 3D. Quita el relieve profundo, las sombras de las nubes y del pasto, el aire caliente y el vapor del Nether.
+- **Bajo:** además quita pasto y nieve 3D, luz de colores, rebote de luz, rayos de sol, desenfoque, gotas en la cámara y huellas.
+- **Personalizado:** aparece solo cuando cambias cualquier opción.
+
+Se eligen en **Configuración del Shader Pack → Perfil**. Al elegir uno se reemplazan todos los ajustes.
 
 ## Instalación
 
@@ -59,8 +68,6 @@ Toca una imagen para ver el video completo con sonido.
 2. Descarga `Tonatiuh_Shaders.zip` desde [la última versión](https://github.com/Ale8787/tonatiuh-shaders/releases/latest). **No lo descomprimas.**
 3. En Minecraft: **Opciones → Gráficos → Shader Packs → Abrir carpeta de Shader Packs** y copia ahí el zip.
 4. Elige `Tonatiuh_Shaders.zip` y pulsa **Aplicar**.
-
-Para cambiar la calidad: **Configuración del Shader Pack → Perfil** (Bajo, Medio o Alto).
 
 ## ¿Encontraste un error?
 
@@ -79,6 +86,6 @@ Además, usa otro nombre, di qué cambiaste, conserva la licencia y ofrécela gr
 
 ---
 
-**English:** **Beta:** playable, but some optimization and fixes are still pending. Tonatiuh is a shader pack for Minecraft Java 26.3 (Fabric + Sodium + Iris 1.11.7) with seasons, 3D grass and snow, auroras and a black hole in the End. Download the zip from [Releases](https://github.com/Ale8787/tonatiuh-shaders/releases/latest), drop it unopened into your `shaderpacks` folder and select it in Iris. Menus are available in English. macOS is not supported. You may publish modified versions if you credit Tonatiuh Shaders by Alex (Ale8787), use a different name and keep them free; see [LICENCIA.txt](LICENCIA.txt).
+**English:** **Beta:** playable, but some optimization and fixes are still pending. Tonatiuh is a shader pack for Minecraft Java 26.3 (Fabric + Sodium + Iris 1.11.7) with seasons, 3D grass and snow, auroras and a black hole in the End. Download the zip from [Releases](https://github.com/Ale8787/tonatiuh-shaders/releases/latest), drop it unopened into your `shaderpacks` folder and select it in Iris. Pick Low, Medium or High (default) under Profile. Menus are available in English. macOS is not supported. You may publish modified versions if you credit Tonatiuh Shaders by Alex (Ale8787), use a different name and keep them free; see [LICENCIA.txt](LICENCIA.txt).
 
 *Proyecto no oficial. No está afiliado con Mojang ni Microsoft.*
