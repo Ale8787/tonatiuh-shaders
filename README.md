@@ -29,14 +29,16 @@ Toca una imagen para ver el video completo con sonido.
 ## Qué incluye
 
 - **Cielo:** nubes con volumen, auroras, cometas, estrellas y vía láctea.
+- **Noche:** polvo estelar, nebulosas, estrellas fugaces, grietas dimensionales y pilares de luz.
 - **Estaciones:** primavera, verano, otoño e invierno, según los días del mundo.
 - **Pasto 3D:** se mueve con el viento y se aparta cuando pasas.
 - **Nieve 3D:** te hundes en ella y dejas surcos y huellas.
 - **Agua:** reflejos, ondas y estela de la barca.
 - **Frío en la cámara:** la escarcha crece en las orillas y la armadura te protege de ella.
-- **Nether:** ambiente propio por bioma, humo, vapor y portal animado.
-- **End:** agujero negro en 3D que curva el cielo a su alrededor.
+- **Nether:** ambiente propio por bioma, humo, vapor, polvo cósmico y portal animado.
+- **End:** agujero negro en 3D que curva el cielo a su alrededor, y pilares de luz en las torres que se apagan al romper el cristal.
 - **Luz de colores:** antorchas, menas y lava iluminan con su propio color.
+- **Contorno del bloque** con el color que elijas (opcional).
 - **Filtros de color** opcionales y un menú completo en español e inglés.
 
 ## Qué necesitas
@@ -50,7 +52,7 @@ Toca una imagen para ver el video completo con sonido.
 | Medio | 58 a 118 | RTX 3050 | 16 GB |
 | Alto | 45 a 101 | RTX 3060 o RX 6600 XT | 16 GB |
 
-\* En una laptop con RTX 3050 de 6 GB y Ryzen 5 6600H, a 1920x1080 y distancia de 16 chunks. El primer número es el lugar más pesado que se midió y el segundo, el Nether.
+\* Medidos con la v1.1; los efectos nuevos de la v1.2 cuestan unos pocos FPS de noche y en el End. En una laptop con RTX 3050 de 6 GB y Ryzen 5 6600H, a 1920x1080 y distancia de 16 chunks. El primer número es el lugar más pesado que se midió y el segundo, el Nether.
 \*\* Estimación: solo se ha probado en esa laptop. No se recomienda sin tarjeta dedicada.
 
 ## Perfiles
