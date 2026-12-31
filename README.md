@@ -41,7 +41,7 @@ Toca una imagen para ver el video completo con sonido.
 - **End:** agujero negro en 3D que curva el cielo a su alrededor, y pilares de luz en las torres que se apagan al romper el cristal.
 - **Luz de colores:** antorchas, menas y lava iluminan con su propio color.
 - **Contorno del bloque** con el color que elijas (opcional).
-- **Filtros de color** opcionales y un menú completo en español e inglés.
+- **Filtros de color** opcionales y un menú en español (de España y de Latinoamérica) e inglés.
 
 ## Qué necesitas
 
