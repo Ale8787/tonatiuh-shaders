@@ -40,6 +40,7 @@ Toca una imagen para ver el video completo con sonido.
 - **Nether:** ambiente propio por bioma, humo, vapor, polvo cósmico y portal animado.
 - **End:** agujero negro en 3D que curva el cielo a su alrededor, y pilares de luz en las torres que se apagan al romper el cristal.
 - **Luz de colores:** antorchas, menas y lava iluminan con su propio color.
+- **Luz en la mano:** antorchas, linternas y demás objetos que dan luz alumbran mientras los llevas.
 - **Contorno del bloque** con el color que elijas (opcional).
 - **Filtros de color** opcionales y un menú en español (de España y de Latinoamérica) e inglés.
 
