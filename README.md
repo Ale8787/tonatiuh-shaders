@@ -6,6 +6,8 @@
 
 > **⚠ Fase beta.** Ya se puede jugar, pero todavía falta parte de la optimización y algunos arreglos. Puedes encontrar errores o FPS bajos; irá mejorando con cada versión.
 
+> **🎮 Hecho para Minecraft Java 26.3.** No se ha probado en versiones anteriores ni posteriores, así que ahí podría fallar.
+
 ### [⬇ Descargar la última versión](https://github.com/Ale8787/tonatiuh-shaders/releases/latest)
 
 ## Videos
@@ -43,7 +45,7 @@ Toca una imagen para ver el video completo con sonido.
 
 ## Qué necesitas
 
-- **Minecraft Java 26.3** con **Fabric, Sodium e Iris 1.11.7**. Es la combinación probada; otras versiones y OptiFine no se han probado.
+- **Minecraft Java 26.3** con **Fabric, Sodium e Iris 1.11.7**. Es la única combinación probada: no se ha probado en versiones anteriores ni posteriores de Minecraft, ni con OptiFine.
 - **Tarjeta gráfica con OpenGL 4.3 y teselado.** No funciona en Mac.
 
 | Perfil | FPS medidos* | Tarjeta sugerida para unos 60 FPS** | RAM |
@@ -54,6 +56,15 @@ Toca una imagen para ver el video completo con sonido.
 
 \* Medidos con la v1.1; los efectos nuevos de la v1.2 cuestan unos pocos FPS de noche y en el End. En una laptop con RTX 3050 de 6 GB y Ryzen 5 6600H, a 1920x1080 y distancia de 16 chunks. El primer número es el lugar más pesado que se midió y el segundo, el Nether.
 \*\* Estimación: solo se ha probado en esa laptop. No se recomienda sin tarjeta dedicada.
+
+## Recomendado para que te vaya mejor
+
+No es obligatorio, pero ayuda a tener más FPS:
+
+- **Un modpack de optimización**, por ejemplo [Keo Optimized](https://modrinth.com/modpack/keo-optimized). Elige su versión para **26.3** y revisa que tengas Iris 1.11.7. Es el que se usa para probar Tonatiuh.
+- **Faster Iris Shadow Mapper**, que acelera las sombras. **Iris ya lo trae incluido desde la 1.11.2**, así que con Iris 1.11.7 no tienes que instalar nada más.
+
+*Son proyectos de otros autores, sin relación con Tonatiuh.*
 
 ## Perfiles
 
@@ -88,6 +99,6 @@ Además, usa otro nombre, di qué cambiaste, conserva la licencia y ofrécela gr
 
 ---
 
-**English:** **Beta:** playable, but some optimization and fixes are still pending. Tonatiuh is a shader pack for Minecraft Java 26.3 (Fabric + Sodium + Iris 1.11.7) with seasons, 3D grass and snow, auroras and a black hole in the End. Download the zip from [Releases](https://github.com/Ale8787/tonatiuh-shaders/releases/latest), drop it unopened into your `shaderpacks` folder and select it in Iris. Pick Low, Medium or High (default) under Profile. Menus are available in English. macOS is not supported. You may publish modified versions if you credit Tonatiuh Shaders by Alex (Ale8787), use a different name and keep them free; see [LICENCIA.txt](LICENCIA.txt).
+**English:** **Beta:** playable, but some optimization and fixes are still pending. Tonatiuh is a shader pack for Minecraft Java 26.3 (Fabric + Sodium + Iris 1.11.7) with seasons, 3D grass and snow, auroras and a black hole in the End. Download the zip from [Releases](https://github.com/Ale8787/tonatiuh-shaders/releases/latest), drop it unopened into your `shaderpacks` folder and select it in Iris. Pick Low, Medium or High (default) under Profile. Menus are available in English. It has not been tested on earlier or later Minecraft versions. For better FPS, an optimization modpack such as [Keo Optimized](https://modrinth.com/modpack/keo-optimized) (26.3 version) is recommended; Faster Iris Shadow Mapper is already built into Iris since 1.11.2. macOS is not supported. You may publish modified versions if you credit Tonatiuh Shaders by Alex (Ale8787), use a different name and keep them free; see [LICENCIA.txt](LICENCIA.txt).
 
 *Proyecto no oficial. No está afiliado con Mojang ni Microsoft.*
